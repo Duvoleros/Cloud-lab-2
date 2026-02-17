@@ -13,6 +13,7 @@ def home():
     <p>Basic Python Flask app deployed to Microsoft Azure App Service.</p>
     <p>Status: Running successfully on {current_time}!</p>
     <p>4th Year Bachelor's Graduate | Vilnius, Lithuania</p>
+    <p> Version 2 </p>
     '''
 
 @app.route('/health')
